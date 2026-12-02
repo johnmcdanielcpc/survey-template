@@ -48,11 +48,12 @@ Run it on a test phone or the local mock server: add a few units, take photos,
 check the missing-info review, build the PDF and Excel, and do a test upload.
 
 ## 5. Set up the upload link (once per app)
-1. script.google.com → New project → paste `google-apps-script/Code.gs`.
-2. Deploy → New deployment → Web app → Execute as **Me**, access **Anyone** → Deploy,
-   allow access, copy the Web app URL.
-3. Open the new app on your phone → Settings → paste the URL and the `UPLOAD_KEY`
-   → Test. Then Settings → Set up another phone → Copy setup link, and send that to the techs.
+Claude does this in the browser on John's laptop (signed in to his Google account):
+1. script.google.com → New project → paste `google-apps-script/Code.gs`, name the project after the form.
+2. Deploy → New deployment → Web app → Execute as **Me**, access **Anyone** → Deploy, copy the Web app URL.
+   (If Google shows a permission screen, John approves it.)
+3. Open the new app → Settings → paste the URL and the `UPLOAD_KEY` → Test connection.
+   Then Settings → Set up another phone → Copy setup link, and give that to John for his phone and the techs.
 
 ## 6. Publishing changes later
 Edit files, bump `version` in `app-config.js` (1.0.0 → 1.0.1…), upload to the repo.
